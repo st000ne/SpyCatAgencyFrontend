@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Spy Cat Agency – Frontend 🐱
+
+Simple frontend dashboard for managing spy cats for the Spy Cat Agency.
+
+This project is part of a technical assessment and focuses on the **Spy Cats CRUD functionality**.
+
+---
+
+## Tech Stack
+
+- Next.js (App Router)
+- TypeScript
+- Fetch API
+
+---
+
+## Features
+
+- List all spy cats
+- Create a new spy cat
+- Update a cat’s salary
+- Delete a spy cat
+- Graceful API error handling (validation & business rules)
+
+---
+
+## Backend Dependency
+
+This frontend expects the backend API to be running at:
+
+    http://localhost:8000
+
+---
 
 ## Getting Started
 
-First, run the development server:
+### 1. Install dependencies
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+    npm install
+### 2. Run development server
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+    npm run dev
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+    http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Notes
+Missions and targets are not implemented on the frontend as per the task requirements.
 
-## Learn More
+Cat breed validation is handled by the backend via TheCatAPI.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Developed as part of the Spy Cat Agency Python Full-Stack Engineer Test Assessment for DevelopsToday.
